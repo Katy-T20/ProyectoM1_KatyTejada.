@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>Color Studio</title>
+        <link rel="stylesheet" href="./styles.css"/>
+    </head>
+    <body>
+        <header>
+            <h1>Colorfly Studio</h1>
+            <p>Inspirate y crea tu paleta de colores preferida!</p>
+            <select id="format">
+                <option value="hsl">HSL</option>
+                <option value="rgb">RGB</option>
+            </select>
+            <select id="count">
+                <option value="6">6 Colores</option>
+                <option value="8">8 Colores</option>
+                <option value="9">9 Colores</option>
+            </select>
+            <button id="generar-btn">Generar Paleta</button>
+        </header>
+        <main>
+            <ul class="container">
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 1</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 2</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 3</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 4</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 5</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 6</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 7</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 8</span>
+                    </div>
+                </li>
+                <li class="color">
+                    <div class="box-color">
+                        <span class="hex-value">Color 9</span>
+                    </div>
+                </li>
+            </ul>
+        </main>
+        <div id="toast" class="toast">Generating palette...</div>
+        <script src="./script.js"></script>
+    </body>
+</html>

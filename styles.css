@@ -1,0 +1,118 @@
+#count {
+    background-color: rgb(71, 161, 194);
+    color: #29005f;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#format {
+    background-color: rgb(81, 165, 196);
+    color: #290d4d;
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button {
+    background-color: rgb(60, 11, 133);
+    color: rgba(227, 208, 255, 0.915);
+    border: none;
+    padding: 1rem 2rem;
+    font-size: 1.2rem;
+    font-weight: bold;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+header {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: rgb(7, 97, 99);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+body {
+    background: #94b3f6c8;
+}
+
+.container {
+    margin: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.color {
+    list-style: none;
+    cursor: pointer;
+    border-radius: 17px;
+    transition: transform 0.3s ease;
+}
+
+.color:active {
+    transform: scale(0.95);
+}
+
+.color:hover {
+    filter: brightness(106%);
+}
+
+.box-color {
+    display: flex;
+    align-items: flex-end;
+    width: 185px;
+    height: 165px;
+    border-radius: 7px;
+    justify-content: center;
+    position: relative;
+    border: 5px #29005f solid;
+}
+
+.hex-value {
+    display: block;
+    margin: 0;
+    padding: 8px;
+    color: #555;
+    position: relative;
+    top: -10px;
+    background: #9fd3f0;
+    border-radius: 5px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border: 2px #29005f solid;
+}
+
+.toast {
+    position: fixed;
+    bottom: 30px;
+    background: #894df3ca;
+    color:rgb(2, 72, 73);
+    padding: 12px 20px;
+    border-radius: 9px;
+    opacity: 0;
+    transform: translate(20px);
+    transition: all 0.4s ease;
+    pointer-events: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.toast.show {
+    opacity: 1;
+    transform: translateY(0);
+}
